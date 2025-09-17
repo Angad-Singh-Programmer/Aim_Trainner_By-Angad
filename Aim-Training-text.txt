@@ -1,0 +1,32 @@
+Aim Training Game (Made with Python)
+
+This is a fun and simple aim training game created using Python and 
+Pygame. It's made to help you get better at aiming and clicking quickly
+Whether you're a gamer or just want to improve your reflexes, this game is a great way to practice.
+
+Features:
+
+	Simple and clean design that’s easy to understand
+
+
+	A timer that counts down while you try to hit as many targets as possible
+
+
+	Targets appear in random places each time, so it stays challenging
+
+
+	You can see your score and how fast you're clicking
+
+
+	Easy-to-use controls that anyone can play with
+
+
+Made with:
+
+	Python – for the main code and game logic
+
+
+	Pygame – to handle the game screen, buttons, and clicking
+
+
+This game is perfect for anyone learning Python or looking for a fun way to practice aiming.
